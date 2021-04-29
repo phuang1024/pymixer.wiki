@@ -4,3 +4,4 @@
     * [CLI Args](cli-args)
 * [GUI](gui)
 * [API](api)
+* [CLI](cli)
