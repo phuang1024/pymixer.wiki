@@ -1,3 +1,6 @@
 * [Home](home)
+* [Getting Started](getting-started)
+    * [Installation](install)
+    * [CLI Args](cli-args)
 * [GUI](gui)
 * [API](api)
