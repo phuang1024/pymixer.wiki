@@ -1,3 +1,3 @@
-* [Home][home]
-* [GUI][gui]
-* [API][api]
+* [Home](home)
+* [GUI](gui)
+* [API](api)
