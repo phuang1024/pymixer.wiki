@@ -4,10 +4,11 @@ When you start Pymixer without any command line arguments by typing `pymixer`,
 a GUI window will pop up.
 
 The interface of Pymixer has 4 sections:
-* Preview: The top left section
-* Sequencer: The bottom left section
-* Properties: The right section
-* Status Bar: The bottom strip
+
+* [Preview](gui-preview): The top left section
+* [Sequencer](gui-sequencer): The bottom left section
+* [Properties](gui-properties): The long skinny section on the right
+* [Status Bar](gui-statusbar): The bottom strip
 
 There are small gray bars separating the sections.
 All of them, except for the one on the bottom, are draggable.
