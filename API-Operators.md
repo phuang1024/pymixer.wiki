@@ -1,0 +1,42 @@
+# Operators
+
+Operators are displayed as buttons in the GUI,
+and a custom function that you define will be run when it is clicked.
+
+## Creating Your Own Operator
+
+To create an operator, we need to create a new class that
+extends from the pre-defined `vpy` Operator type:
+
+``` python
+import vpy
+
+class EXAMPLE_OT_MyOperator(vpy.types.Operator):
+    ...
+```
+
+Our recommended way of naming your Operator class is in the format `GROUP_OT_SpecificFunction`.
+For example, if you are writing a script to add text, and this operator adds large text,
+you would name your operator `TEXT_OT_AddLargeText`.
+
+After creating your own Operator class, we need to define some variables inside of it:
+
+``` python
+import vpy
+
+class EXAMPLE_OT_MyOperator(vpy.types.Operator):
+    label = "My Operator"
+    description = "An example operator."
+    idname = "example.my_operator"
+
+    def execute(self, context: vpy.types.Context, *args, **kwargs):
+        print("You have run my operator!")
+        return "FINISHED"
+```
+
+* `label`: The text that will show up when you display this operator in the GUI.
+* `description`: A description of what this operator does.
+* `idname`: A path in the form `group.name`, which must be unique. This will be added to the submodule `vpy.ops`.
+    For example, if you set your idname to `example.my_operator`, you can access your operator with `vpy.ops.example.my_operator`.
+
+
