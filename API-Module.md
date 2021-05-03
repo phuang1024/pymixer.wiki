@@ -7,3 +7,5 @@ You can install it with `pip`:
 
 The GUI does not need the `vpy` module to function properly, as it is bundled with the installer.
 However, while developing, it may be helpful to have type hinting and autocomplete for `vpy`.
+
+`vpy` stands for Video Python.
