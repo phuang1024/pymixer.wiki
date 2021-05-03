@@ -13,6 +13,7 @@ extends from the pre-defined `vpy` Operator type:
 ``` python
 import vpy
 
+
 class EXAMPLE_OT_MyOperator(vpy.types.Operator):
     ...
 ```
@@ -25,6 +26,7 @@ After creating your own Operator class, we need to define some variables inside 
 
 ``` python
 import vpy
+
 
 class EXAMPLE_OT_MyOperator(vpy.types.Operator):
     label = "My Operator"
@@ -41,3 +43,27 @@ class EXAMPLE_OT_MyOperator(vpy.types.Operator):
 * `idname`: A path in the form `group.name`, which must be unique. This will be added to the submodule `vpy.ops`.
     For example, if you set your idname to `example.my_operator`, you can access your operator with `vpy.ops.example.my_operator`.
 * `execute(self, context, *args, **kwargs)`: This is the function that will run when the user clicks on your operator.
+
+Last, we need to register this class, which is telling `vpy` that we want to add this class into the module.
+
+``` python
+import vpy
+
+
+class EXAMPLE_OT_MyOperator(vpy.types.Operator):
+    label = "My Operator"
+    description = "An example operator."
+    idname = "example.my_operator"
+
+    def execute(self, context: vpy.types.Context, *args, **kwargs):
+        print("You have run my operator!")
+        return "FINISHED"
+
+
+def register():
+    vpy.utils.register_class(EXAMPLE_OT_MyOperator)
+```
+
+The `register_class` function will add the operator to `vpy.ops`.
+
+## Detailed Documentation
