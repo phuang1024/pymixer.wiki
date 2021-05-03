@@ -38,5 +38,4 @@ class EXAMPLE_OT_MyOperator(vpy.types.Operator):
 * `description`: A description of what this operator does.
 * `idname`: A path in the form `group.name`, which must be unique. This will be added to the submodule `vpy.ops`.
     For example, if you set your idname to `example.my_operator`, you can access your operator with `vpy.ops.example.my_operator`.
-
-
+* `execute(self, context, *args, **kwargs)`: This is the function that will run when the user clicks on your operator.
