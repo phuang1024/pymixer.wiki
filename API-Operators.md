@@ -3,6 +3,8 @@
 Operators are displayed as buttons in the GUI,
 and a custom function that you define will be run when it is clicked.
 
+Detailed description of all options are at the bottom.
+
 ## Creating Your Own Operator
 
 To create an operator, we need to create a new class that
