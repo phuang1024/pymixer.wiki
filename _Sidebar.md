@@ -8,4 +8,6 @@
     * [Properties](gui-properties)
     * [Status Bar](gui-statusbar)
 * [API](api)
+    * [Module](api-module)
+    * [Operators](api-operators)
 * [CLI](cli)
